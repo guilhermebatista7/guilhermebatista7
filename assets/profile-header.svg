@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title description">
+  <title id="title">Guilherme Batista</title>
+  <desc id="description">Desenvolvedor Full Stack com foco em aplicações web.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1220" />
+      <stop offset="55%" stop-color="#142b3b" />
+      <stop offset="100%" stop-color="#123d36" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#5eead4" />
+      <stop offset="100%" stop-color="#86efac" />
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#cbd5e1" stroke-opacity="0.055" stroke-width="1" />
+    </pattern>
+  </defs>
+  <rect width="1200" height="300" rx="24" fill="url(#background)" />
+  <rect width="1200" height="300" rx="24" fill="url(#grid)" />
+  <circle cx="1030" cy="30" r="190" fill="#5eead4" fill-opacity="0.07" />
+  <circle cx="1100" cy="260" r="150" fill="#86efac" fill-opacity="0.06" />
+  <path d="M 770 300 C 850 190, 925 230, 1010 100 S 1150 55, 1200 0" fill="none" stroke="url(#accent)" stroke-opacity="0.48" stroke-width="2" />
+  <path d="M 800 300 C 880 205, 955 245, 1040 115 S 1165 75, 1200 30" fill="none" stroke="url(#accent)" stroke-opacity="0.22" stroke-width="1" />
+  <rect x="76" y="78" width="42" height="4" rx="2" fill="url(#accent)" />
+  <text x="76" y="151" fill="#f8fafc" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="52" font-weight="700" letter-spacing="-1.5">Guilherme Batista</text>
+  <text x="78" y="195" fill="#cbd5e1" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="21" font-weight="400">Desenvolvedor Full Stack</text>
+  <text x="78" y="238" fill="#99f6e4" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="15" font-weight="500" letter-spacing="1.2">TYPESCRIPT  ·  REACT  ·  NODE.JS</text>
+</svg>
