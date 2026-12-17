@@ -1,132 +1,150 @@
+# 👨🏾‍💻 Guilherme Batista | Junior Full Stack Developer
 
-<!-- HEADER -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:172554,100:312E81&height=180&section=header&text=Guilherme%20Batista&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=Junior%20Full%20Stack%20Developer&descAlignY=58&descSize=16"/>
+\<div align="center">
 
-<h2 align="center">Olá, sou o Guilherme! 👋</h2>
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,45:172554,100:166534&height=190&section=header&text=Guilherme%20Batista&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Junior%20Full%20Stack%20Developer&descAlignY=60&descSize=17](https://capsule-render.vercel.app/api?type=waving\&color=0:0D1117,45:172554,100:166534\&height=190\&section=header\&text=Guilherme%20Batista\&fontSize=42\&fontColor=ffffff\&fontAlignY=38\&desc=Junior%20Full%20Stack%20Developer\&descAlignY=60\&descSize=17)"/>
 
-<p align="center">
-  Desenvolvedor Full Stack focado na construção de aplicações web,
-  APIs REST e soluções completas utilizando tecnologias modernas.
-</p>
+\<a href="[https://github.com/guilhermebatista7](https://github.com/guilhermebatista7)"> \<img src="[https://img.shields.io/badge/GITHUB-guilhermebatista7-111827?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-guilhermebatista7-111827?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a> \<a href="SEU_LINKEDIN_AQUI"> \<img src="[https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/> \</a>
 
-<p align="center">
-  <a href="https://github.com/guilhermebatista7">
-    <img src="https://img.shields.io/badge/GitHub-guilhermebatista7-181717?style=for-the-badge&logo=github"/>
-  </a>
-  <a href="https://www.linkedin.com/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
-  </a>
-</p>
+\</div>
 
 ---
 
-## 🚀 Tecnologias
+## 01 / Sobre mim
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=javascript,typescript,react,nodejs,html,css,bootstrap,prisma,postgres,git,github&theme=dark" />
-</p>
+Desenvolvedor **Full Stack Júnior**, com experiência prática na construção e manutenção de aplicações web, desenvolvimento de APIs REST e integração com bancos de dados.
 
----
+Atualmente atuo na área de desenvolvimento web e suporte técnico na **Infra4BR**, trabalhando com PHP, JavaScript, HTML e CSS, participando da implementação de funcionalidades, correções e evolução de sistemas.
 
-## 📊 GitHub Dashboard
+Tenho foco no ecossistema JavaScript/TypeScript, especialmente Node.js e React, além de experiência com Prisma e PostgreSQL.
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=guilhermebatista7&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=guilhermebatista7&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
+Gosto de transformar problemas reais em soluções tecnológicas, desenvolver aplicações de ponta a ponta e aprender continuamente sobre arquitetura de software e boas práticas de desenvolvimento.
 
-<p align="center">
-  <img width="70%" src="https://streak-stats.demolab.com?user=guilhermebatista7&theme=tokyonight&hide_border=true" />
-</p>
+**Objetivo:** evoluir como Software Engineer, contribuindo para projetos que envolvam desenvolvimento de sistemas, APIs e aplicações escaláveis.
 
 ---
 
-## 📈 Atividade no GitHub
+## 02 / Projetos em destaque
 
-<p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=guilhermebatista7&theme=tokyo-night&hide_border=true&area=true" />
-</p>
+### 🌳 Cidade Raíz — Sistema de Gestão de Arborização Urbana
 
----
+Plataforma web desenvolvida para facilitar solicitações e acompanhamento de plantios de árvores em áreas urbanas, conectando cidadãos e administração pública.
 
-## 💼 Projetos em destaque
+**Frontend**
 
-### 🌳 Cidade Raíz
+- Interface para cidadãos e administradores.
+- Gerenciamento e acompanhamento de solicitações.
+- Integração com a API REST.
 
-<p>
-  Plataforma web para solicitação e acompanhamento de plantio de árvores urbanas,
-  conectando cidadãos e administração pública.
-</p>
+Tecnologias: React, TypeScript e Material UI.
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">Frontend</h3>
-      <p align="center">
-        Interface web para cidadãos e administradores, com acompanhamento
-        de solicitações e gerenciamento de informações.
-      </p>
-      <p align="center">
-        <img src="https://skillicons.dev/icons?i=react,typescript&theme=dark"/>
-      </p>
-      <p align="center">
-        <a href="https://github.com/guilhermebatista7/cidade-raiz-frontend">
-          <img src="https://img.shields.io/badge/Ver%20Frontend-1F6FEB?style=for-the-badge&logo=github&logoColor=white"/>
-        </a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">Backend</h3>
-      <p align="center">
-        API REST responsável pelas regras de negócio, autenticação,
-        autorização e gerenciamento dos dados.
-      </p>
-      <p align="center">
-        <img src="https://skillicons.dev/icons?i=nodejs,typescript,prisma,postgres&theme=dark"/>
-      </p>
-      <p align="center">
-        <a href="https://github.com/guilhermebatista7/cidade-raiz-backend">
-          <img src="https://img.shields.io/badge/Ver%20Backend-1F6FEB?style=for-the-badge&logo=github&logoColor=white"/>
-        </a>
-      </p>
-    </td>
-  </tr>
-</table>
+
+
+**Backend**
+
+- API REST para gerenciamento das solicitações.
+- Autenticação e controle de acesso por perfil.
+- Regras de negócio e validação de dados.
+- Integração com banco de dados.
+
+Tecnologias: Node.js, TypeScript, Express, Prisma e PostgreSQL.
+
+
 
 ---
 
-### 📡 CryptoRadar
+### 📡 CryptoRadar — Monitoramento de Criptomoedas
 
-<p>
-  Aplicação voltada ao monitoramento de criptomoedas e acompanhamento
-  de carteiras, com visualização de dados e indicadores do mercado.
-</p>
+Projeto voltado ao acompanhamento do mercado de criptomoedas, com visualização de informações, indicadores e monitoramento de ativos digitais.
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,typescript,nodejs&theme=dark"/>
-</p>
+- Desenvolvimento de interface para visualização de dados.
+- Organização e apresentação de informações do mercado.
+- Estruturação de funcionalidades relacionadas ao acompanhamento de ativos.
 
-<p align="center">
-  <a href="https://github.com/guilhermebatista7/cryptoradar">
-    <img src="https://img.shields.io/badge/Ver%20Projeto-1F6FEB?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-</p>
+Tecnologias: React, TypeScript e Node.js.
+
+
 
 ---
 
-## 📫 Vamos nos conectar?
+## 03 / Tecnologias e ferramentas
 
-<p align="center">
-  <a href="https://github.com/guilhermebatista7">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
-  </a>
-  <a href="https://www.linkedin.com/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin"/>
-  </a>
-</p>
+### Linguagens
 
-<p align="center">
-  <i>Transformando ideias em soluções através da tecnologia.</i>
-</p>
+\<p>
+\<img src="[https://skillicons.dev/icons?i=javascript,typescript,php,html,css](https://skillicons.dev/icons?i=javascript,typescript,php,html,css)"/>
+\</p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:312E81,50:172554,100:0D1117&height=100&section=footer"/>
+`JavaScript` `TypeScript` `PHP` `HTML5` `CSS3`
+
+### Frontend
+
+\<p>
+\<img src="[https://skillicons.dev/icons?i=react,vite,bootstrap](https://skillicons.dev/icons?i=react,vite,bootstrap)"/>
+\</p>
+
+`React` `Vite` `Bootstrap` `Responsive Design`
+
+### Backend
+
+\<p>
+\<img src="[https://skillicons.dev/icons?i=nodejs,express,prisma](https://skillicons.dev/icons?i=nodejs,express,prisma)"/>
+\</p>
+
+`Node.js` `Express` `REST APIs` `Prisma`
+
+### Banco de dados
+
+\<p>
+\<img src="[https://skillicons.dev/icons?i=postgres,supabase](https://skillicons.dev/icons?i=postgres,supabase)"/>
+\</p>
+
+`PostgreSQL` `Supabase` `SQL`
+
+### Ferramentas e desenvolvimento
+
+\<p> \<img src="[https://skillicons.dev/icons?i=git,github,vscode,linux,docker](https://skillicons.dev/icons?i=git,github,vscode,linux,docker)"/> \</p>
+
+`Git` `GitHub` `VS Code` `Linux` `Docker`
+
+---
+
+## 04 / GitHub Dashboard
+
+\<div align="center">
+
+\<img width="100%" src="[https://github-readme-stats.vercel.app/api?username=guilhermebatista7&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=guilhermebatista7\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true\&rank_icon=github)"/>
+
+\<img width="100%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=guilhermebatista7&layout=compact&theme=tokyonight&hide_border=true&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=guilhermebatista7\&layout=compact\&theme=tokyonight\&hide_border=true\&langs_count=8)"/>
+
+\<img width="100%" src="[https://streak-stats.demolab.com?user=guilhermebatista7&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=guilhermebatista7\&theme=tokyonight\&hide_border=true)"/>
+
+\</div>
+
+---
+
+## 05 / Atividade no GitHub
+
+\<div align="center">
+
+\<img width="100%" src="[https://github-readme-activity-graph.vercel.app/graph?username=guilhermebatista7&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=guilhermebatista7\&theme=tokyo-night\&hide_border=true\&area=true)"/>
+
+\</div>
+
+---
+
+## 06 / Vamos nos conectar?
+
+\<div align="center">
+
+Estou aberto a oportunidades profissionais, novos desafios e projetos relacionados ao desenvolvimento de software.
+
+\<a href="[https://github.com/guilhermebatista7](https://github.com/guilhermebatista7)"> \<img src="[https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a> \<a href="SEU_LINKEDIN_AQUI"> \<img src="[https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/> \</a>
+
+\<br/>\<br/>
+
+*Transformando ideias em soluções através da tecnologia.*
+
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:166534,50:172554,100:0D1117&height=110&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:166534,50:172554,100:0D1117\&height=110\&section=footer)"/>
+
+\</div>
